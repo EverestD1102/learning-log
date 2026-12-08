@@ -29,8 +29,13 @@
 
 正：ctf-player
 
-ユーザー名を修正することでログインに成功した。
+ユーザー名を修正することでログインに成功し、Frugをget!
 
+
+
+done!
+
+以下、AIでまとめたSSH接続コマンド
 ## SSH接続コマンド
 
 ### 基本構文
@@ -124,16 +129,4 @@ ssh -v user@example.com
 | `No route to host` | 接続先への通信経路がない、または通信できない |
 | `Host key verification failed` | ホスト鍵の検証に失敗した |
 
-### 公式マニュアルの確認方法
 
-```bash
-man ssh
-```
-
-SSHのオプションや使用方法を確認できる。
-
-done!
-
-
-
-### Solved
