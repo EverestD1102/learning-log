@@ -24,5 +24,6 @@ Alpaca{brought_AGI_to_humanity..._yes,_Alpaca_Gentle_Intelligence.}
 done!
 
 
+
 ### Solved "AlpacaHack 2100" [Misc] 🦙
 https://alpacahack.com/challenges/alpacahack-2100
