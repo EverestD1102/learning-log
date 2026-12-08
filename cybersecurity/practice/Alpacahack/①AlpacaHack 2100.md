@@ -2,10 +2,8 @@
 ### 日付：2026-12-08
 ### ジャンル： Misc
 ### 難易度：1.5/10
-### Solved "AlpacaHack 2100" [Misc] 🦙
-https://alpacahack.com/challenges/alpacahack-2100
 
-##Writeup
+## Writeup
 ### AlpacaHack 2100
 問題文：🦙 < フラグは Daily AlpacaHack の 2100年1月 のカレンダーにあるパカ
 https://alpacahack.com/daily へ接続し、カレンダーを確認。
@@ -14,6 +12,8 @@ https://alpacahack.com/daily へ接続し、カレンダーを確認。
 month=の後を「2100-01」へ変更。
 
 カレンダー内にFrugが表示
-done
-
 Alpaca{brought_AGI_to_humanity..._yes,_Alpaca_Gentle_Intelligence.}
+done!
+
+### Solved "AlpacaHack 2100" [Misc] 🦙
+https://alpacahack.com/challenges/alpacahack-2100
